@@ -3,8 +3,8 @@ Genesis core project for M&amp;G Studio
 this is a working process 
 The first tested core is now available below.
 it allows you select your cheats with in the new chest manager on the Anologue pocket. 
-again thank you  please let me know if you find any bugs or kinks and if this core works for you 
-awesome buy me a coffee ☕ thanks
+again thank you  please let me know if you find any bugs or kinks send a screenshot alongside the problems you are experiencing again  thank you ,if this core works for you 
+awesome buy me a coffee ☕ thanks for being an awesome community I am proud to be part of it.
 cashtag $Bravo12480
 
 
